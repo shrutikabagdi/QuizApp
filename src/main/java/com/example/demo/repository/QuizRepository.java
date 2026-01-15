@@ -40,7 +40,7 @@ public class QuizRepository {
 
     public int save(QuizQuestion q) {
         String sql = """
-                INSERT INTO quiz_question 
+                INSERT INTO quiz_question
                 (question, option_a, option_b, option_c, option_d, correct_option)
                 VALUES (?,?,?,?,?,?)
                 """;

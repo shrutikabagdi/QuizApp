@@ -64,7 +64,6 @@ public class QuizService {
             }
         }
 
-        // ✅ SAVE RESULT IN DB
         QuizResult result = new QuizResult(
                 requestDTO.getUsername(),
                 score,
